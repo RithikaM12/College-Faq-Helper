@@ -16,3 +16,4 @@ for features, real in test:
     correct+=guess==real
     print(features, "guess:", guess, "| real:", real)
 print("Score:", correct, "of", len(test))
+
